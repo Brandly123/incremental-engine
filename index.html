@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Collector</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="javascript/break_eternity.js" ></script>
+    <script src="javascript/settings.js" defer></script>
+    <script src="javascript/popups.js" defer></script>
+    <script src="javascript/tabs.js" defer></script>
+    <script src="javascript/game.js" defer></script>
+    <script src="javascript/index.js" defer></script>
+    <script src="javascript/saving.js" defer></script>
+</head>
+<body>
+    <h2 id="points">You have x points</h2>
+    <h3 id="softcap">Softcap</h3>
+    <div class="row">
+        <div class="col tablist">
+            <button onclick="openTab(true, this, 'main')">Main</button>
+            <div class="tablist2" id="mainList">
+                <button onclick="openTab(false, this, 'fun2')">Fun</button>
+                <button onclick="openTab(false, this, 'funner2')" name="milestones">Funner
+                    <span class="indicator">!</span>
+                </button>
+            </div>
+            <button onclick="openTab(true, this, 'misc')">Miscellaneous</button>
+            <div class="tablist2" id="miscList">
+                <button onclick="openTab(false, this, 'settings2')">Settings</button>
+            </div>
+        </div>
+
+        <div class="tab" id="fun2tab">
+            here is fun
+        </div>
+        <div class="tab" id="funner2tab">
+            here is funner
+        </div>
+        <div class="tab" id="settings2tab">
+            <h2>Basic Settings</h2>
+            <button onclick="hardReset()">hardReset</button>
+            <button onclick="exportSave()">Copy Save</button>
+            <button onclick="importSave()">the other thing</button>
+            <h2>Mobile QoL</h2>
+            
+            <button onclick="toggleHorizontalBar()">Horizontal Bar?</button>
+        </div>
+    </div>
+    <div id="popupbox">
+    </div>
+
+    <div id="upgrades"></div>
+</body>
+</html>
